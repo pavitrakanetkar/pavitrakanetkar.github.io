@@ -398,6 +398,7 @@ footer {
     .footer-content {
         flex-direction: column;
     }
+    
 }
 
 /* CERTIFICATIONS */
@@ -446,6 +447,10 @@ footer {
 .certification-details p {
     color: #737b84;
     font-size: 0.9rem;
+}
+
+.analysis-item h3 {
+    color: #fff;
 }
 
 
